@@ -2,7 +2,7 @@
  
 - [Start](Home)
 - [Installation](Installation)
-- [Audio-Quellen](Audio-Quellen)
+- [Audio Quellen](Audio-Quellen)
 - [Arbeitsbereiche](Arbeitsbereiche)
 - [DMX-Ausgabe](DMX-Ausgabe)
 - [Wolfmix](Wolfmix)
