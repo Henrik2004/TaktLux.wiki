@@ -4,7 +4,7 @@
 - [Installation](Installation)
 - [Audio Quellen](Audio-Quellen)
 - [Arbeitsbereiche](Arbeitsbereiche)
-- [DMX-Ausgabe](DMX-Ausgabe)
+- [DMX Ausgabe](DMX-Ausgabe)
 - [Wolfmix](Wolfmix)
 - [Fixtures](Fixtures)
 - [Fernsteuerung](Fernsteuerung)
