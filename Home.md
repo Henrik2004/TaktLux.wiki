@@ -7,9 +7,9 @@ TaktLux ist eine audio-reaktive Lichtshow- und Visual-Software für DJ-Setups. S
 | Thema | Inhalt |
 |---|---|
 | [Installation](Installation) | Voraussetzungen und Start |
-| [Audio-Quellen](Audio-Quellen) | Systemaudio, Line-In, Demo |
+| [Audio-Quellen](Audio%E2%80%90Quellen) | Systemaudio, Line-In, Demo |
 | [Arbeitsbereiche](Arbeitsbereiche) | AUTO, SHOW, EDITOR, SETUP |
-| [DMX-Ausgabe](DMX-Ausgabe) | USB-DMX, Art-Net, sACN |
+| [DMX-Ausgabe](Audio%E2%80%90Quellen) | USB-DMX, Art-Net, sACN |
 | [Wolfmix](Wolfmix) | OS2L und MIDI |
 | [Fixtures](Fixtures) | Profile anlegen und importieren |
 | [Fernsteuerung](Fernsteuerung) | Handy und Tablet im WLAN |
